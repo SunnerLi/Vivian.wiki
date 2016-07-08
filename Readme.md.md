@@ -1,3 +1,13 @@
 ## Vivian    
 
-A simple telegram bot that can help you remember the English vocabulary.
+A simple telegram bot that can help you remember the English vocabulary.    
+
+Abstract    
+----------------------
+This program would work on telegram. After you are interactive with bot, you would keep choosing the correcting answer of the native meaning.     
+
+Usage    
+----------------------
+1. ```python GUI1.py``` to extend the word you want to remember
+2. ```python vivian.py```, and open the vivian bot.
+3. try to choose the correct answer!
