@@ -1,5 +1,5 @@
 # Vivian    
-![Packagist](https://github.com/SunnerLi/ImageSocket/blob/master/Image/logo.jpeg)</br>   
+![Packagist](https://github.com/SunnerLi/Vivian/blob/master/img/introduction.png)</br>   
 A simple telegram bot that can help you remember the English vocabulary.    
 
 Abstract    
